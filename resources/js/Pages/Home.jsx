@@ -1,12 +1,9 @@
 
-import Master from "../Layouts/Master"
-export default function Home(){
+//import Master from "../Layouts/Master"
+export default function Home({name}){
     return(
         <>
-        <Master/>
-   
-
-
-    </>
+        <h1>Hello, Welcome {name} from Our Teams</h1>
+        </>
     )
 }
